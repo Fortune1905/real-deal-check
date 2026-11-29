@@ -4,5 +4,16 @@
   "private": true,
   "type": "module",
   "license": "MIT",
-  "scripts": { "test": "node --test \"test/**/*.test.mjs\"" }
+  "scripts": {
+    "test": "node --test \"test/**/*.test.mjs\""
+  },
+  "author": "Fortune Made LLC (https://fortunemadeusa.com)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Fortune1905/real-deal-check.git"
+  },
+  "homepage": "https://github.com/Fortune1905/real-deal-check#readme",
+  "bugs": {
+    "url": "https://github.com/Fortune1905/real-deal-check/issues"
+  }
 }
