@@ -1,0 +1,38 @@
+body.page { min-height: 100vh; }
+.wrap { max-width: 880px; margin: 0 auto; padding: 22px 16px 30px; }
+.head { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; margin-bottom: 14px; flex-wrap: wrap; }
+.head h1 { font-size: 26px; }
+#filter {
+  font: inherit; padding: 8px 12px; border: 1px solid var(--line); border-radius: 10px; background: #fff; min-width: 240px;
+}
+#filter:focus { outline: 2px solid var(--gold); outline-offset: 1px; }
+.items { list-style: none; margin: 0 0 14px; padding: 0; display: grid; gap: 8px; }
+.item {
+  display: grid; grid-template-columns: 1fr auto auto; gap: 14px; align-items: center;
+  background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px;
+}
+.item .t { min-width: 0; }
+.item .t a, .item .t span.name {
+  display: block; font-weight: 600; color: var(--ink); text-decoration: none;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.item .t a:hover { text-decoration: underline; }
+.item .meta { font-size: 12px; color: var(--muted); }
+.item .meta b { color: var(--goldDeep); font-weight: 600; letter-spacing: .05em; text-transform: uppercase; font-size: 11px; margin-right: 6px; }
+.item .nums { text-align: right; font-variant-numeric: tabular-nums; }
+.item .nums .now { font: 700 18px/1.1 var(--serif); }
+.item .nums .rng { font-size: 12px; color: var(--muted); }
+.item .nums .rng .lo { color: var(--good); font-weight: 600; }
+.item button, .actions button {
+  font: inherit; font-size: 12.5px; padding: 6px 10px; border-radius: 8px; border: 1px solid var(--line); background: #fff; color: var(--ink2); cursor: pointer;
+}
+.item button:hover { border-color: var(--gold); }
+.actions { display: flex; align-items: center; gap: 12px; margin-top: 8px; }
+button.danger { color: var(--bad); border-color: #eec6cf; }
+button.danger.armed { background: var(--bad); color: #fff; }
+.about p { margin: 6px 0 0; color: var(--ink2); }
+.empty { color: var(--ink2); }
+@media (max-width: 560px) {
+  .item { grid-template-columns: 1fr auto; }
+  .item button { grid-column: 1 / -1; justify-self: start; }
+}

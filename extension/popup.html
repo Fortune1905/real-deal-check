@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Real Deal Check</title>
+  <link rel="stylesheet" href="ui.css">
+</head>
+<body class="popup">
+  <header class="top">
+    <img src="icons/icon48.png" width="30" height="30" alt="">
+    <div class="brand">
+      <b>Real Deal Check</b>
+      <span>by Fortune Made</span>
+    </div>
+  </header>
+
+  <main>
+    <section class="card state" id="blocked" hidden>
+      <h1>Open a shop page first</h1>
+      <p>Chrome does not let extensions read this kind of page (browser pages, the Chrome Web Store, PDF viewer). Open a product page in an online shop and click the icon again.</p>
+    </section>
+
+    <section class="card state" id="noprice" hidden>
+      <h1>No price found on this page</h1>
+      <p>Open one product's own page (not a search or a list of products) and click the icon again. Prices that appear only in the cart cannot be read.</p>
+      <p class="small" id="nopriceWhere"></p>
+    </section>
+
+    <div id="result" hidden>
+      <section class="card product">
+        <p class="store" id="store"></p>
+        <h2 class="ptitle" id="ptitle"></h2>
+        <div class="pricebox">
+          <span class="price" id="price"></span>
+          <span class="claim" id="claim" hidden><s id="claimRef"></s> <em id="claimPct"></em></span>
+        </div>
+        <p class="claimname small" id="claimName" hidden></p>
+        <p class="small" id="priceNote" hidden>This shop publishes no product data, so the price was read from the page layout. Check it matches what you see.</p>
+      </section>
+
+      <section class="verdict" id="verdict">
+        <div class="vhead">
+          <span class="vicon" id="vicon" aria-hidden="true"></span>
+          <div>
+            <p class="vword" id="vword"></p>
+            <h1 id="headline"></h1>
+          </div>
+        </div>
+        <ul class="reasons" id="reasons"></ul>
+      </section>
+
+      <section class="card row" id="unitCard" hidden>
+        <div>
+          <h3>Unit price</h3>
+          <p class="small" id="unitFrom"></p>
+        </div>
+        <b class="unit" id="unit"></b>
+      </section>
+
+      <section class="card" id="histCard">
+        <h3>Prices you've seen <span class="muted" id="histCount"></span></h3>
+        <div class="spark" id="spark"></div>
+        <p class="small" id="histNote"></p>
+      </section>
+
+      <div class="links">
+        <a href="history.html" target="_blank" id="savedLink">Your saved items</a>
+        <button type="button" class="more" id="moreBtn" aria-expanded="false" aria-controls="moreBox">More &#9662;</button>
+      </div>
+
+      <div id="moreBox" hidden>
+        <section class="card toggle">
+          <label class="switch">
+            <input type="checkbox" id="auto">
+            <span class="knob" aria-hidden="true"></span>
+            <span class="tl">Remember prices automatically on Amazon, Walmart, Target, Best Buy and the Steam store</span>
+          </label>
+          <p class="small" id="autoNote"></p>
+        </section>
+        <p class="foot">Uses only this page and the prices you saw yourself. It is not a full price history of the store. No account, no ads; nothing leaves your computer.</p>
+      </div>
+    </div>
+  </main>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

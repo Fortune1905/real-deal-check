@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Real Deal Check: your saved items</title>
+  <link rel="stylesheet" href="ui.css">
+  <link rel="stylesheet" href="history.css">
+</head>
+<body class="page">
+  <header class="top">
+    <img src="icons/icon48.png" width="30" height="30" alt="">
+    <div class="brand">
+      <b>Real Deal Check</b>
+      <span>by Fortune Made</span>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="head">
+      <div>
+        <h1>Your saved items</h1>
+        <p class="small" id="summary"></p>
+      </div>
+      <input type="search" id="filter" placeholder="Find an item" aria-label="Find an item">
+    </div>
+    <p class="empty card" id="empty" hidden>Nothing saved yet. Open a product page in an online shop and click the Real Deal Check icon: its price is remembered here.</p>
+    <ul class="items" id="items"></ul>
+    <section class="card about">
+      <h3>What is stored, and where</h3>
+      <p>For each item you checked (or opened on the five stores, if you turned on automatic remembering): the store, the store's product number, the title, and the lowest and highest price you saw on each day, for up to 120 days. Up to 500 items; the oldest go first. It is kept in Chrome on this computer only. Nothing is sent to Fortune Made or anyone else.</p>
+      <div class="actions">
+        <button type="button" id="clear" class="danger">Delete all saved prices</button>
+        <span class="small" id="clearNote"></span>
+      </div>
+    </section>
+    <p class="foot">Real Deal Check is made by Fortune Made LLC (<a href="https://fortunemadeusa.com" target="_blank" rel="noopener noreferrer">fortunemadeusa.com</a>). Not affiliated with Amazon, Walmart, Target, Best Buy, Valve/Steam or any shop.</p>
+  </main>
+  <script type="module" src="history.js"></script>
+</body>
+</html>
